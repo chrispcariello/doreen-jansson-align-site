@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doreen Jansson | Align Leadership & Wellness</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0A2540',
+            sage: '#6B8F71',
+            gold: '#C9A84C',
+            cream: '#F8F6F1',
+            charcoal: '#1F2937'
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+    .gradient-hero { background: linear-gradient(135deg, #0A2540 0%, #1a3a5c 100%); }
+  </style>
+</head>
+<body class="bg-cream text-charcoal">
+  <!-- Navigation -->
+  <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="text-2xl font-serif font-bold text-navy">Doreen Jansson</div>
+      <div class="hidden md:flex space-x-8 text-sm font-medium">
+        <a href="#about" class="hover:text-gold transition">About</a>
+        <a href="#services" class="hover:text-gold transition">Services</a>
+        <a href="#wellness" class="hover:text-gold transition">Wellness</a>
+        <a href="#assessment" class="hover:text-gold transition">Assessment</a>
+        <a href="#contact" class="bg-navy text-white px-5 py-2 rounded-full hover:bg-gold transition">Book a Call</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="gradient-hero text-white pt-32 pb-24 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <p class="text-gold uppercase tracking-widest text-sm mb-4">Faith-Rooted Leadership & Wellness</p>
+        <h1 class="text-5xl md:text-6xl font-serif leading-tight mb-6">Lead with clarity, energy, and alignment—without losing yourself.</h1>
+        <p class="text-xl opacity-90 mb-8">Helping high-impact leaders and organizations create sustainable excellence through whole-person alignment. Corporate results with faith-rooted depth.</p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#assessment" class="bg-gold text-navy px-8 py-4 rounded-full font-semibold hover:bg-white transition text-center">Free Alignment Assessment</a>
+          <a href="#services" class="border border-white px-8 py-4 rounded-full hover:bg-white hover:text-navy transition text-center">Explore Services</a>
+        </div>
+      </div>
+      <div class="bg-white/10 rounded-2xl p-8 backdrop-blur">
+        <div class="aspect-[4/5] bg-sage/20 rounded-xl flex items-center justify-center text-center">
+          <p class="text-lg">Professional Portrait<br>of Doreen</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 px-6">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-4xl font-serif text-navy mb-6">Who I Am</h2>
+      <div class="grid md:grid-cols-2 gap-12">
+        <div>
+          <p class="text-lg mb-4">For 15 years I served as CEO of Soundview Pregnancy Services, growing it from a single center into a thriving multi-location organization that has impacted countless lives. That journey taught me a truth I now help others live: <strong>healthy organizations are built by healthy leaders.</strong></p>
+          <p class="mb-4">With over 30 years in mission-driven leadership, I have walked through board conflict, culture rebuilds, external success while internally exhausted, and the deep work of realignment. Today, through Align Leadership and Align Wellness, I guide leaders and women from surviving to truly flourishing.</p>
+          <p>My husband Pete (retired pastor with 46 years of ministry) and I also partner in faith-based marriage and family leadership coaching, drawing from our own story of grace, second chances, and blended family.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-lg">
+          <h3 class="text-2xl font-serif text-navy mb-4">Credentials & Experience</h3>
+          <ul class="space-y-3">
+            <li>✓ 15 years CEO, Soundview Pregnancy Services</li>
+            <li>✓ Grew organization from 1 center to multi-location</li>
+            <li>✓ 30+ years mission-driven leadership</li>
+            <li>✓ Certified Wellness Coach & Leadership Consultant</li>
+            <li>✓ Partner with Pete Jansson in marriage & family leadership</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="bg-white py-20 px-6">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-4xl font-serif text-navy text-center mb-4">How We Align</h2>
+      <p class="text-center text-lg mb-12 max-w-2xl mx-auto">Whether you lead a corporation, nonprofit, or ministry—or simply want to lead your own life from wholeness—there is a path for you.</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="border border-sage/30 rounded-2xl p-8 hover:shadow-xl transition">
+          <h3 class="text-2xl font-serif text-navy mb-4">Align Leadership</h3>
+          <p class="mb-4">For executives, teams, and organizations ready to move beyond burnout into sustainable, high-impact leadership. Corporate and ministry tracks available.</p>
+          <ul class="text-sm space-y-2 mb-6">
+            <li>• Organizational & leadership assessment</li>
+            <li>• Culture & values alignment</li>
+            <li>• Strategy roadmap & ongoing advisory</li>
+            <li>• Measurable reduction in leadership burnout</li>
+          </ul>
+          <a href="#contact" class="text-gold font-semibold">Learn More →</a>
+        </div>
+        <div class="border border-sage/30 rounded-2xl p-8 hover:shadow-xl transition">
+          <h3 class="text-2xl font-serif text-navy mb-4">Align Wellness</h3>
+          <p class="mb-4">Whole-person coaching for women and leaders who have poured into everyone else. Restore energy, identity, and sustainable rhythms so you can lead from fullness.</p>
+          <ul class="text-sm space-y-2 mb-6">
+            <li>• Identity & faith reconnection</li>
+            <li>• Energy & nervous system support</li>
+            <li>• Sustainable rhythms (not perfection)</li>
+            <li>• Leadership effectiveness through personal wellness</li>
+          </ul>
+          <a href="#contact" class="text-gold font-semibold">Learn More →</a>
+        </div>
+        <div class="border border-gold/40 rounded-2xl p-8 hover:shadow-xl transition bg-gold/5">
+          <h3 class="text-2xl font-serif text-navy mb-4">Aligned Couples & Families</h3>
+          <p class="mb-4">With Pete Jansson. Faith-based marriage and leadership-at-home coaching for executives and couples. Drawing from 46 years of pastoral ministry and our own story of redemption.</p>
+          <ul class="text-sm space-y-2 mb-6">
+            <li>• Executive couple intensives</li>
+            <li>• Leading well at work & home</li>
+            <li>• Second chances & blended family wisdom</li>
+          </ul>
+          <a href="#contact" class="text-gold font-semibold">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 Domains -->
+  <section id="wellness" class="py-20 px-6 bg-sage/10">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-4xl font-serif text-navy mb-4">The Six Domains of Wellness</h2>
+      <p class="text-lg mb-12">Wellness Wednesday series exploring how each domain fuels better leadership and sustainable performance.</p>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-xl shadow">Physical</div>
+        <div class="bg-white p-6 rounded-xl shadow">Emotional</div>
+        <div class="bg-white p-6 rounded-xl shadow">Intellectual</div>
+        <div class="bg-white p-6 rounded-xl shadow">Social</div>
+        <div class="bg-white p-6 rounded-xl shadow">Occupational</div>
+        <div class="bg-white p-6 rounded-xl shadow">Spiritual</div>
+      </div>
+      <p class="mt-8 text-sm opacity-70">Each article includes scientific research, practical leadership application, biblical insight, and real stories.</p>
+    </div>
+  </section>
+
+  <!-- Assessment CTA -->
+  <section id="assessment" class="py-20 px-6 bg-navy text-white text-center">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-4xl font-serif mb-6">Discover Your Alignment Path</h2>
+      <p class="text-xl mb-8">Take the free 6 Domains Wellness & Leadership Alignment Assessment. Receive personalized recommendations in minutes.</p>
+      <a href="#contact" class="bg-gold text-navy px-10 py-4 rounded-full text-lg font-semibold hover:bg-white transition inline-block">Start Free Assessment</a>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer id="contact" class="bg-charcoal text-cream py-16 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-serif mb-4">Ready to Align?</h2>
+      <p class="mb-8">Book a complimentary 60-minute Discovery Call to explore how we can work together.</p>
+      <a href="mailto:hello@doreenjansson.com" class="bg-gold text-navy px-8 py-3 rounded-full font-semibold">Book Your Discovery Call</a>
+      <p class="mt-12 text-sm opacity-70">Doreen Jansson • Align Leadership & Align Wellness • Partnered with Pete Jansson</p>
+    </div>
+  </footer>
+</body>
+</html>
